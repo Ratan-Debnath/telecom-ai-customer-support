@@ -1,0 +1,27 @@
+
+# Core application
+streamlit
+python-dotenv
+pandas
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# LLM integration
+langchain-groq
+groq
+
+# Vector database
+langchain-chroma
+chromadb
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Document processing
+pypdf
+fpdf2
